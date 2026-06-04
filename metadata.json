@@ -1,0 +1,6 @@
+{
+  "name": "KiosKu Marketplace TopUp",
+  "description": "Platform portal penjualan Pulsa, Token Listrik, Top Up E-Wallet, dan Voucher Game dengan gateway pembayaran otomatis serta panel Admin pengelolaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
